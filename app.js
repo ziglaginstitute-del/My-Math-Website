@@ -1309,6 +1309,8 @@ function initMobileNavigation() {
       closeBtn.addEventListener("click", (e) => {
         e.stopPropagation();
         closeDrawer();
+        const activeToggle = document.querySelector(".nav-drawer-toggle, .mobile-nav-toggle");
+        if (activeToggle) activeToggle.focus();
       });
     }
 

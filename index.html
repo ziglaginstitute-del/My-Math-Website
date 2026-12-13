@@ -3,20 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ziglag Institute | Understand the World. Think Mathematically.</title>
-  <meta name="description" content="Discover a better way to learn Mathematics and Science, develop problem-solving skills, and prepare confidently for your examinations with Ziglag Institute.">
+  <title>Ziglag Institute | Mathematics. Science. Innovation.</title>
+  <meta name="description" content="Learn mathematics and science with structured lessons, interactive explanations and guided practice designed to help Nigerian students excel in school and beyond.">
   <link rel="icon" type="image/png" href="ZIG logo transparent.png">
-  <link rel="stylesheet" href="style.css?v=4.2">
+  <link rel="stylesheet" href="style.css?v=5.0">
 </head>
 <body>
 
   <!-- ======================================================================
-       NAVIGATION DRAWER OVERLAY & SLIDE-OUT DRAWER
+       NAVIGATION DRAWER OVERLAY & SLIDE-OUT DRAWER (Tablet & Mobile)
        ====================================================================== -->
   <div class="nav-drawer-overlay" id="nav-drawer-overlay" aria-hidden="true"></div>
 
   <aside class="nav-drawer" id="nav-drawer" aria-label="Navigation Drawer" aria-hidden="true">
-    <!-- Drawer Header -->
     <div class="nav-drawer-header">
       <a href="index.html" class="logo" aria-label="Ziglag Institute Home">
         <img src="ZIG logo transparent.png" alt="Ziglag Institute Logo" class="logo-img">
@@ -25,13 +24,10 @@
       <button type="button" class="nav-drawer-close" aria-label="Close navigation menu">✕</button>
     </div>
 
-    <!-- Drawer Navigation Body -->
     <div class="nav-drawer-body">
-
-      <!-- Group 1: INSTITUTION -->
       <div class="nav-drawer-group">
         <div class="nav-drawer-group-title">INSTITUTION</div>
-        <a href="index.html" class="nav-drawer-link active">
+        <a href="index.html" class="nav-drawer-link active" aria-current="page">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">🏛️</span>
             <span>Home</span>
@@ -40,14 +36,21 @@
         <a href="about.html" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">📖</span>
-            <span>About Ziglag Institute</span>
+            <span>About</span>
           </span>
         </a>
-        <a href="#learning-approach" class="nav-drawer-link">
+        <a href="courses.html" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">🧭</span>
-            <span>Our Learning Approach</span>
+            <span class="nav-drawer-link-icon">📚</span>
+            <span>Courses</span>
           </span>
+        </a>
+        <a href="tutoring.html" class="nav-drawer-link">
+          <span class="nav-drawer-link-meta">
+            <span class="nav-drawer-link-icon">👨‍🏫</span>
+            <span>Tutoring</span>
+          </span>
+          <span class="nav-drawer-badge">1-on-1</span>
         </a>
         <a href="contact.html" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
@@ -57,46 +60,31 @@
         </a>
       </div>
 
-      <!-- Group 2: ACADEMIC PROGRAMMES -->
       <div class="nav-drawer-group">
-        <div class="nav-drawer-group-title">ACADEMIC PROGRAMMES</div>
+        <div class="nav-drawer-group-title">EXAMINATION PATHWAYS</div>
         <a href="courses.html?sphere=secondary" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">📐</span>
-            <span>Junior Secondary</span>
+            <span>Junior & Senior Secondary</span>
           </span>
-          <span class="nav-drawer-badge">JSS 1–3</span>
-        </a>
-        <a href="courses.html?sphere=secondary" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">📊</span>
-            <span>Senior Secondary</span>
-          </span>
-          <span class="nav-drawer-badge">SSS 1–3</span>
+          <span class="nav-drawer-badge">JSS · SSS</span>
         </a>
         <a href="courses.html?sphere=exams" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">🎓</span>
-            <span>WASSCE / NECO</span>
+            <span>WAEC / WASSCE & NECO</span>
           </span>
           <span class="nav-drawer-badge">National</span>
         </a>
         <a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">⚡</span>
-            <span>JAMB / UTME</span>
+            <span>JAMB / UTME CBT Mock</span>
           </span>
-          <span class="nav-drawer-badge" style="background: rgba(21, 154, 156, 0.12); color: var(--color-teal-text);">CBT Mock</span>
-        </a>
-        <a href="courses.html" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">🔬</span>
-            <span>Mathematics and Science</span>
-          </span>
+          <span class="nav-drawer-badge">CBT</span>
         </a>
       </div>
 
-      <!-- Group 3: STUDENT PORTAL -->
       <div class="nav-drawer-group">
         <div class="nav-drawer-group-title">STUDENT PORTAL</div>
         <a href="login.html" class="nav-drawer-link">
@@ -108,7 +96,7 @@
         <a href="register.html" class="nav-drawer-link">
           <span class="nav-drawer-link-meta">
             <span class="nav-drawer-link-icon">✨</span>
-            <span>Create Account</span>
+            <span>Start Learning</span>
           </span>
         </a>
         <a href="dashboard.html" class="nav-drawer-link">
@@ -116,59 +104,21 @@
             <span class="nav-drawer-link-icon">📈</span>
             <span>Student Dashboard</span>
           </span>
-          <span style="font-size: 0.72rem; color: var(--color-text-muted);">🔒 Protected</span>
+          <span style="font-size: 0.72rem; color: var(--color-text-muted);">🔒 Portal</span>
         </a>
       </div>
-
-      <!-- Group 4: LEARNING RESOURCES -->
-      <div class="nav-drawer-group">
-        <div class="nav-drawer-group-title">LEARNING RESOURCES</div>
-        <a href="courses.html" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">📚</span>
-            <span>Public Course Information</span>
-          </span>
-        </a>
-        <a href="tutoring.html" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">👨‍🏫</span>
-            <span>1-on-1 Tutoring</span>
-          </span>
-          <span class="nav-drawer-badge" style="background: rgba(16, 185, 129, 0.1); color: #10B981;">Private</span>
-        </a>
-        <a href="vault.html" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">🗄️</span>
-            <span>Resource Vault</span>
-          </span>
-        </a>
-        <a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">💻</span>
-            <span>CBT Mock Examination</span>
-          </span>
-        </a>
-        <a href="qa.html" class="nav-drawer-link">
-          <span class="nav-drawer-link-meta">
-            <span class="nav-drawer-link-icon">💬</span>
-            <span>Q&A Hub</span>
-          </span>
-        </a>
-      </div>
-
     </div>
 
-    <!-- Drawer Footer Actions -->
     <div class="nav-drawer-footer">
-      <a href="register.html" class="btn btn-primary" style="width: 100%;">Get Started ➜</a>
+      <a href="register.html" class="btn btn-primary" style="width: 100%;">Start Learning ➜</a>
       <a href="login.html" class="btn btn-secondary" style="width: 100%;">Sign In</a>
     </div>
   </aside>
 
   <div class="app-container">
-    
+
     <!-- ======================================================================
-         1. MINIMAL TOP NAVIGATION BAR (Clean & Uncrowded)
+         PUBLIC GLOBAL NAVIGATION
          ====================================================================== -->
     <header class="navbar" id="app-nav">
       <a href="index.html" class="logo" aria-label="Ziglag Institute Home">
@@ -176,11 +126,18 @@
         <span>Ziglag Institute</span>
       </a>
 
-      <!-- Minimal Header Actions Cluster -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="tutoring.html">Tutoring</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
       <div class="navbar-actions">
         <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle light or dark theme">☀️</button>
         <a href="login.html" class="btn btn-secondary btn-sm nav-signin-btn">Sign In</a>
-        <a href="register.html" class="btn btn-primary btn-sm nav-getstarted-btn">Get Started</a>
+        <a href="register.html" class="btn btn-primary btn-sm nav-getstarted-btn">Start Learning</a>
         <button class="nav-drawer-toggle" id="nav-drawer-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-drawer">
           <span>☰</span>
         </button>
@@ -188,124 +145,105 @@
     </header>
 
     <!-- ======================================================================
-         2. WELCOMING ACADEMIC HERO SECTION
+         SECTION 1 — HERO
          ====================================================================== -->
     <main class="hero">
       <div class="hero-content">
-        <!-- Live Academic Season Status Pill (Inspired by Bibleway Live Status) -->
         <div class="hero-status-pill">
           <span class="status-dot-pulse"></span>
-          <span>2026 Academic Season Active</span>
+          <span>Mathematics. Science. Innovation.</span>
           <span class="hero-status-divider">•</span>
-          <span style="color: var(--color-amber-text); font-weight: 700;">WAEC · NECO · JAMB Calibrated</span>
+          <span style="color: var(--color-amber-text); font-weight: 700;">WAEC · NECO · JAMB</span>
         </div>
 
         <h1 class="hero-title">
-          Understand the world. <br>
-          <span class="highlight-teal">Think mathematically.</span>
+          Building Mathematical Confidence. <br>
+          <span class="highlight-teal">Inspiring Scientific Thinking.</span>
         </h1>
 
         <p class="hero-description">
-          Discover a better way to learn Mathematics and Science, develop problem-solving skills, and prepare confidently for your examinations.
+          Learn mathematics and science with structured lessons, interactive explanations and guided practice designed to help Nigerian students excel in school and beyond.
         </p>
 
         <div class="hero-actions">
-          <a href="register.html" class="btn btn-primary btn-lg">Get Started ➜</a>
-          <a href="login.html" class="btn btn-secondary btn-lg">Sign In</a>
+          <a href="courses.html" class="btn btn-primary btn-lg">Explore Courses ➜</a>
+          <a href="register.html" class="btn btn-secondary btn-lg">Start Learning</a>
         </div>
 
-        <!-- Academic Trust Metrics Bar -->
         <div class="hero-trust-bar">
           <div class="hero-trust-item">
             <span>🎯</span>
-            <span><strong>Curriculum Aligned:</strong> WASSCE · UTME · NECO</span>
+            <span><strong>Curriculum Aligned:</strong> WASSCE · NECO · UTME</span>
           </div>
           <div class="hero-trust-item">
             <span>⚡</span>
-            <span><strong>Real-Time CBT:</strong> Authentic Timed Practice</span>
+            <span><strong>Guided Practice:</strong> Interactive Drills &amp; CBT</span>
           </div>
           <div class="hero-trust-item">
             <span>👨‍🏫</span>
-            <span><strong>Expert Mentorship:</strong> Mr. Isaac Olusola (MSc)</span>
+            <span><strong>Academic Lead:</strong> Mr. Isaac Olusola (MSc)</span>
           </div>
         </div>
       </div>
 
-      <!-- Sophisticated Mathematical Visualisation Card -->
+      <!-- Interactive Mathematical Visualisation -->
       <div class="hero-visual">
         <div class="math-visual-card">
-          <!-- Card Header & Interactive Curve Switcher -->
           <div class="math-visual-header">
             <div class="math-visual-title">
               <span>📊</span>
               <span id="vis-curve-title">Trigonometric Function: f(x) = sin(x)</span>
             </div>
             <div class="math-visual-tabs" role="tablist" aria-label="Visualisation Curves">
-              <button class="math-tab-btn active" onclick="switchVisualCurve('sine', this)">Sine Wave</button>
-              <button class="math-tab-btn" onclick="switchVisualCurve('parabola', this)">Parabola</button>
-              <button class="math-tab-btn" onclick="switchVisualCurve('gaussian', this)">Normal Curve</button>
+              <button type="button" class="math-tab-btn active" onclick="switchVisualCurve('sine', this)">Sine Wave</button>
+              <button type="button" class="math-tab-btn" onclick="switchVisualCurve('parabola', this)">Parabola</button>
+              <button type="button" class="math-tab-btn" onclick="switchVisualCurve('gaussian', this)">Normal Curve</button>
             </div>
           </div>
 
-          <!-- Cartesian Coordinate Plane SVG -->
           <div style="position: relative; width: 100%; aspect-ratio: 16/10; background: var(--color-bg); border-radius: var(--radius-sm); border: 1px solid var(--color-border); overflow: hidden;">
-            <svg id="hero-math-svg" viewBox="0 0 500 300" width="100%" height="100%" style="display: block;">
+            <svg id="hero-math-svg" viewBox="0 0 500 300" width="100%" height="100%" style="display: block;" role="img" aria-label="Interactive Cartesian function graph">
               <defs>
-                <!-- Grid Pattern -->
                 <pattern id="cartesian-grid" width="25" height="25" patternUnits="userSpaceOnUse">
-                  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="var(--color-border)" stroke-width="0.75" opacity="0.8"/>
+                  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="var(--color-border)" stroke-width="0.75" opacity="0.85"/>
                 </pattern>
-                <!-- Subtle Gradient for Integral Shading -->
                 <linearGradient id="curve-area-gradient" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stop-color="#159A9C" stop-opacity="0.32"/>
                   <stop offset="100%" stop-color="#159A9C" stop-opacity="0.02"/>
                 </linearGradient>
-                <!-- Arrow Markers for Coordinate Axes -->
                 <marker id="axis-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                  <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#102A43"/>
+                  <path d="M 0 1.5 L 8 5 L 0 8.5 z" class="math-axis-arrow"/>
                 </marker>
               </defs>
 
-              <!-- Cartesian Grid Background -->
               <rect width="100%" height="100%" fill="url(#cartesian-grid)" />
 
-              <!-- Axes: Y-axis (x = 250) and X-axis (y = 150) -->
-              <line x1="250" y1="285" x2="250" y2="15" stroke="#102A43" stroke-width="1.8" marker-end="url(#axis-arrow)" />
-              <line x1="15" y1="150" x2="485" y2="150" stroke="#102A43" stroke-width="1.8" marker-end="url(#axis-arrow)" />
+              <line x1="250" y1="285" x2="250" y2="15" class="math-axis-line" stroke-width="1.8" marker-end="url(#axis-arrow)" />
+              <line x1="15" y1="150" x2="485" y2="150" class="math-axis-line" stroke-width="1.8" marker-end="url(#axis-arrow)" />
 
-              <!-- Axis Labels -->
-              <text x="475" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#102A43">x</text>
-              <text x="258" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#102A43">y</text>
+              <text x="475" y="142" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" class="math-axis-label">x</text>
+              <text x="258" y="24" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" class="math-axis-label">y</text>
               <text x="238" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)">0</text>
 
-              <!-- Axis Numeric Ticks -->
               <text x="125" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)" text-anchor="middle">-π</text>
               <text x="187.5" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)" text-anchor="middle">-π/2</text>
               <text x="312.5" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)" text-anchor="middle">π/2</text>
               <text x="375" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)" text-anchor="middle">π</text>
               <text x="437.5" y="165" font-family="'JetBrains Mono', monospace" font-size="10" fill="var(--color-text-muted)" text-anchor="middle">2π</text>
 
-              <!-- Shaded Integral Area -->
               <path id="svg-integral-area" d="M 250 150 C 275 90, 300 80, 312.5 80 C 330 80, 355 110, 375 150 Z" fill="url(#curve-area-gradient)"/>
-
-              <!-- Primary Function Curve Path (Teal) -->
               <path id="svg-function-curve" d="M 25 150 Q 87.5 20, 150 150 T 275 150 T 400 150 T 475 220" fill="none" stroke="#159A9C" stroke-width="2.75" stroke-linecap="round"/>
-
-              <!-- Tangent Line at Peak (Orange) -->
               <line id="svg-tangent-line" x1="250" y1="80" x2="375" y2="80" stroke="#F28C28" stroke-width="2" stroke-dasharray="4,4"/>
 
-              <!-- Interactive Point of Tangency P(x0, y0) -->
               <circle id="svg-tracer-point" cx="312.5" cy="80" r="5.5" fill="#F28C28" stroke="#FFFFFF" stroke-width="2">
                 <animate attributeName="r" values="5;7;5" dur="2s" repeatCount="indefinite"/>
               </circle>
 
-              <!-- Coordinate Callout Badge in SVG -->
               <g id="svg-coord-badge" transform="translate(325, 65)">
                 <rect width="96" height="26" rx="6" fill="#102A43" opacity="0.95"/>
                 <text x="48" y="17" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">P(π/2, 1.0)</text>
               </g>
 
-              <!-- Geometric Triangle Accents -->
               <g id="svg-geometric-shape" opacity="0.65">
                 <polygon points="250,150 312.5,150 312.5,80" fill="none" stroke="var(--color-text-muted)" stroke-width="1.2" stroke-dasharray="3,3"/>
                 <rect x="302.5" y="140" width="10" height="10" fill="none" stroke="var(--color-text-muted)" stroke-width="1"/>
@@ -313,302 +251,269 @@
             </svg>
           </div>
 
-          <!-- Mathematical Expressions Strip -->
           <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--color-border); flex-wrap: wrap; gap: 0.5rem; font-size: 0.8rem;">
-            <div style="display: flex; gap: 0.5rem; align-items: center;">
-              <span class="hub-xp-chip" style="font-size: 0.72rem; padding: 0.2rem 0.5rem; color: var(--color-teal-text);">Derivative: f'(x) = cos(x)</span>
-              <span class="hub-xp-chip" style="font-size: 0.72rem; padding: 0.2rem 0.5rem; background: var(--color-orange-soft); color: var(--color-amber-text);">Slope m = 0.0</span>
+            <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+              <span id="vis-derivative-chip" class="hub-xp-chip" style="font-size: 0.72rem; padding: 0.2rem 0.55rem; color: var(--color-teal-text);">f'(x) = cos(x)</span>
+              <span id="vis-slope-chip" class="hub-xp-chip" style="font-size: 0.72rem; padding: 0.2rem 0.55rem; background: var(--color-orange-soft); color: var(--color-amber-text);">Slope m = 0.0</span>
             </div>
-            <span style="font-family: var(--font-mono); color: var(--color-text-secondary); font-size: 0.75rem;">∫ sin(x) dx = -cos(x) + C</span>
+            <span id="vis-integral-text" style="font-family: var(--font-mono); color: var(--color-text-secondary); font-size: 0.75rem;">∫ sin(x) dx = -cos(x) + C</span>
           </div>
         </div>
       </div>
     </main>
 
     <!-- ======================================================================
-         3. INTRODUCTION TO ZIGLAG INSTITUTE
+         SECTION 2 — LEARNING PATHWAYS (Mathematics, Physics, Chemistry, Biology)
          ====================================================================== -->
-    <section class="section-wrapper" id="introduction" style="padding-top: 2rem;">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-subtitle">Institutional Mission</span>
-          <h2>An Academic Academy Engineered for Mathematical Intelligence</h2>
-        </div>
-        <p style="max-width: 520px; text-align: right;" class="text-muted">
-          We move students past surface memorisation into permanent conceptual mastery, analytical confidence, and examination distinction.
-        </p>
-      </div>
-
-      <div class="benefits-grid">
-        <div class="benefit-card">
-          <div class="benefit-icon-box">🧠</div>
-          <h3>Understand Concepts Deeply</h3>
-          <p>
-            Move beyond memorising formulas. Build deep, intuitive comprehension of foundational principles, mathematical logic, and real-world scientific applications.
-          </p>
-        </div>
-
-        <div class="benefit-card">
-          <div class="benefit-icon-box" style="color: var(--color-amber-text); background: var(--color-orange-soft); border-color: rgba(242, 140, 40, 0.25);">📐</div>
-          <h3>Learn Through Visual Explanations</h3>
-          <p>
-            Complex algebraic transformations and geometric theorems come alive through dynamic graphs, coordinate diagrams, and clear step-by-step whiteboard derivations.
-          </p>
-        </div>
-
-        <div class="benefit-card">
-          <div class="benefit-icon-box">⚡</div>
-          <h3>Practise with Confidence</h3>
-          <p>
-            Solve exam-calibrated questions with instant diagnostic hints, step-by-step mathematical reasoning, and immediate feedback that transforms mistakes into milestones.
-          </p>
-        </div>
-
-        <div class="benefit-card">
-          <div class="benefit-icon-box" style="color: #10B981; background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.25);">🎓</div>
-          <h3>Prepare Effectively for Examinations</h3>
-          <p>
-            Targeted syllabus tracks for WASSCE, JAMB UTME, NECO, and Cambridge GCSE/A-Levels ensure you master timing, speed shortcuts, and marking scheme rubrics.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         4. OUR LEARNING APPROACH (4-Step Learning Architecture)
-         ====================================================================== -->
-    <section class="section-wrapper" id="learning-approach" style="background: var(--color-surface-subtle); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); border-radius: var(--radius-xl); padding-top: 4rem; padding-bottom: 4rem;">
-      <div class="section-header" style="text-align: center; justify-content: center; flex-direction: column; align-items: center; margin-bottom: 1.5rem;">
-        <span class="section-subtitle">Our Learning Approach</span>
-        <h2 style="margin-top: 0.5rem;">How Learning Works at Ziglag Institute</h2>
-        <p style="max-width: 620px; margin: 0.75rem auto 0 auto; text-align: center;" class="text-muted">
-          Our systematic 4-step framework takes each student from diagnostic baseline to verified mathematical confidence and examination readiness.
-        </p>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-number-pill">STEP 01</div>
-          <h3>Assess Your Understanding</h3>
-          <p>
-            Take a focused diagnostic quiz to establish your baseline proficiency and evaluate your current knowledge across topics.
-          </p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number-pill" style="color: var(--color-amber-text); background: var(--color-orange-soft); border-color: rgba(242, 140, 40, 0.25);">STEP 02</div>
-          <h3>Identify Knowledge Gaps</h3>
-          <p>
-            Pinpoint exact concept roadblocks—whether algebraic manipulation, trigonometric identities, speed pacing, or proof structure.
-          </p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number-pill">STEP 03</div>
-          <h3>Learn Through Explanations</h3>
-          <p>
-            Master concepts through visual explanations, whiteboard video lectures, and structured PDF notes that build from first principles.
-          </p>
-        </div>
-
-        <div class="step-card">
-          <div class="step-number-pill" style="color: #10B981; background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.25);">STEP 04</div>
-          <h3>Practise & Measure Growth</h3>
-          <p>
-            Reinforce skills through timed CBT tests, study streaks, and detailed derivation breakdowns until exam day excellence is assured.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         5. ACADEMIC PROGRAMMES AND PATHWAYS
-         ====================================================================== -->
-    <section class="section-wrapper" id="programmes">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-subtitle">Academic Programmes</span>
-          <h2>Tailored Curricula for Every Academic Stage</h2>
-        </div>
-        <p style="max-width: 480px; text-align: right;" class="text-muted">
-          Whether building early high school fundamentals or targeting top percentiles in national exams, select your dedicated pathway.
-        </p>
-      </div>
-
-      <div class="pathways-grid">
-        <!-- Pathway 1: Junior Secondary -->
-        <div class="pathway-card">
-          <div>
-            <span class="pathway-badge">Junior High (JSS 1–3)</span>
-            <h3>Junior Secondary Mathematics</h3>
-            <p>
-              Build solid algebraic foundations, master number bases, ratios, plane geometry, and simple equations to prepare for senior STEM subjects.
-            </p>
-            <ul class="pathway-features">
-              <li><span>✓</span> Number bases, fractions & indices</li>
-              <li><span>✓</span> Linear equations & word problems</li>
-              <li><span>✓</span> Angles, polygons & circle basics</li>
-              <li><span>✓</span> Introduction to basic statistics</li>
-            </ul>
-          </div>
-          <a href="courses.html?sphere=secondary" class="btn btn-secondary btn-sm" style="width: 100%;">Explore Junior Syllabus ➜</a>
-        </div>
-
-        <!-- Pathway 2: Senior Secondary -->
-        <div class="pathway-card">
-          <div>
-            <span class="pathway-badge" style="background: var(--color-teal-soft); color: var(--color-teal-text); border-color: rgba(21, 154, 156, 0.25);">Senior High (SSS 1–3)</span>
-            <h3>Senior Secondary Mathematics</h3>
-            <p>
-              Rigorous high school syllabus covering quadratic functions, coordinate geometry, circle theorems, trigonometry, and calculus introductions.
-            </p>
-            <ul class="pathway-features">
-              <li><span>✓</span> Quadratic equations & polynomials</li>
-              <li><span>✓</span> Trigonometric ratios & bearings</li>
-              <li><span>✓</span> Circle theorems & geometry proofs</li>
-              <li><span>✓</span> Coordinate geometry & vectors</li>
-            </ul>
-          </div>
-          <a href="courses.html?sphere=secondary" class="btn btn-secondary btn-sm" style="width: 100%;">Explore Senior Syllabus ➜</a>
-        </div>
-
-        <!-- Pathway 3: WASSCE / NECO -->
-        <div class="pathway-card">
-          <div>
-            <span class="pathway-badge" style="background: var(--color-orange-soft); color: var(--color-amber-text); border-color: rgba(242, 140, 40, 0.25);">National Exam Prep</span>
-            <h3>WASSCE & NECO Preparation</h3>
-            <p>
-              Master WAEC and NECO theory and objective formats with complete past question solutions, step-by-step marking rubrics, and exam endurance drills.
-            </p>
-            <ul class="pathway-features">
-              <li><span>✓</span> Theory question step-by-step derivations</li>
-              <li><span>✓</span> Complete 10-year past question archives</li>
-              <li><span>✓</span> WAEC examiner marking scheme mastery</li>
-              <li><span>✓</span> Timed mock papers & formula vaults</li>
-            </ul>
-          </div>
-          <a href="courses.html?sphere=exams" class="btn btn-primary btn-sm" style="width: 100%;">Prepare for WASSCE ➜</a>
-        </div>
-
-        <!-- Pathway 4: JAMB UTME -->
-        <div class="pathway-card">
-          <div>
-            <span class="pathway-badge" style="background: rgba(239, 68, 68, 0.1); color: #DC2626; border-color: rgba(239, 68, 68, 0.25);">Speed & CBT Mastery</span>
-            <h3>JAMB / UTME Preparation</h3>
-            <p>
-              High-speed problem solving shortcuts, speed-run strategies, and computer-based examination training with authentic 40-question countdown timers.
-            </p>
-            <ul class="pathway-features">
-              <li><span>✓</span> 40-question speed-run shortcuts</li>
-              <li><span>✓</span> Onscreen calculator technique training</li>
-              <li><span>✓</span> Logarithms, sets & calculus speed tricks</li>
-              <li><span>✓</span> Instant score analysis & topic diagnostics</li>
-            </ul>
-          </div>
-          <a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="width: 100%;">Launch UTME Mock ➜</a>
-        </div>
-
-        <!-- Pathway 5: Physics & STEM -->
-        <div class="pathway-card">
-          <div>
-            <span class="pathway-badge">STEM Sciences</span>
-            <h3>Physics & Practical STEM</h3>
-            <p>
-              Deep, intuitive physics coverage spanning mechanics, heat energy, waves, electricity, electromagnetism, and practical experimental paper guides.
-            </p>
-            <ul class="pathway-features">
-              <li><span>✓</span> Mechanics, vectors & Newton's laws</li>
-              <li><span>✓</span> Heat energy & thermodynamics</li>
-              <li><span>✓</span> Electric circuits & magnetic fields</li>
-              <li><span>✓</span> WAEC & NECO practical exam guides</li>
-            </ul>
-          </div>
-          <a href="courses.html?sphere=exams" class="btn btn-secondary btn-sm" style="width: 100%;">Explore Physics Pathway ➜</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         6. MATHEMATICS AND SCIENCE LEARNING (Interactive Demonstrations)
-         ====================================================================== -->
-    <section class="section-wrapper" id="mathematics-and-science">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-subtitle">Interactive Learning</span>
-          <h2>Experience the Ziglag Difference</h2>
-        </div>
-        <p style="max-width: 480px; text-align: right;" class="text-muted">
-          We combine interactive digital drills with clear mathematical notation to make challenging subjects accessible and intuitive.
-        </p>
-      </div>
-
-      <div class="experience-layout">
-        <!-- Left: Interactive CBT Question Challenge -->
+    <section class="r1-section" id="learning-pathways">
+      <div class="r1-section-head">
         <div>
-          <div class="glass-card" style="padding: 2rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
+          <span class="r1-eyebrow">Learning Pathways</span>
+          <h2>Core Science &amp; Mathematics Disciplines</h2>
+        </div>
+        <p class="r1-section-lead">
+          Structured subject pathways designed to build enduring conceptual mastery across secondary school and examination preparation.
+        </p>
+      </div>
+
+      <div class="r1-grid-4">
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon">📐</div>
+            <h3 style="margin-top: 1rem;">Mathematics</h3>
+            <p>
+              Algebra, geometry, trigonometry, coordinate systems, statistics, and introductory calculus taught from first principles.
+            </p>
+            <ul class="r1-tag-list">
+              <li class="r1-tag">JSS 1–3</li>
+              <li class="r1-tag">SSS 1–3</li>
+              <li class="r1-tag">Calculus</li>
+            </ul>
+          </div>
+          <a href="courses.html?sphere=secondary" class="btn btn-secondary btn-sm">Explore Mathematics ➜</a>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon r1-card-icon--orange">⚡</div>
+            <h3 style="margin-top: 1rem;">Physics</h3>
+            <p>
+              Mechanics, waves, optics, thermal physics, electricity, and practical experimental analysis with worked derivations.
+            </p>
+            <ul class="r1-tag-list">
+              <li class="r1-tag">Mechanics</li>
+              <li class="r1-tag">Circuits</li>
+              <li class="r1-tag">Waves</li>
+            </ul>
+          </div>
+          <a href="courses.html?sphere=exams" class="btn btn-secondary btn-sm">Explore Physics ➜</a>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon">🧪</div>
+            <h3 style="margin-top: 1rem;">Chemistry</h3>
+            <p>
+              Atomic structure, stoichiometry, chemical bonding, thermodynamics, equilibrium, and organic reaction pathways.
+            </p>
+            <ul class="r1-tag-list">
+              <li class="r1-tag">Stoichiometry</li>
+              <li class="r1-tag">Organic</li>
+              <li class="r1-tag">Equilibrium</li>
+            </ul>
+          </div>
+          <a href="courses.html" class="btn btn-secondary btn-sm">Explore Chemistry ➜</a>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon r1-card-icon--navy">🧬</div>
+            <h3 style="margin-top: 1rem;">Biology</h3>
+            <p>
+              Cell biology, genetics, human physiology, ecology, and scientific inquiry aligned with national and international syllabi.
+            </p>
+            <ul class="r1-tag-list">
+              <li class="r1-tag">Genetics</li>
+              <li class="r1-tag">Physiology</li>
+              <li class="r1-tag">Ecology</li>
+            </ul>
+          </div>
+          <a href="courses.html" class="btn btn-secondary btn-sm">Explore Biology ➜</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3 — OUR LEARNING APPROACH (5-Step Methodology)
+         ====================================================================== -->
+    <section class="r1-section r1-section--subtle" id="learning-approach">
+      <div class="r1-section-head r1-section-head--center">
+        <span class="r1-eyebrow">Our Learning Approach</span>
+        <h2>A Structured 5-Step Method for Lasting Mastery</h2>
+        <p class="r1-section-lead">
+          Every topic at Ziglag Institute follows a disciplined pedagogical sequence so students move from intuition to examination confidence.
+        </p>
+      </div>
+
+      <div class="r1-grid-5">
+        <article class="r1-card">
+          <div>
+            <span class="r1-step-num">STEP 01</span>
+            <h3 style="margin-top: 0.85rem;">Understand the Concept</h3>
+            <p>Build clear intuition from first principles before memorising any formula or shortcut.</p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-step-num">STEP 02</span>
+            <h3 style="margin-top: 0.85rem;">Explore Visual Explanations</h3>
+            <p>See algebraic relationships, coordinate graphs, and physical models come alive step by step.</p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-step-num">STEP 03</span>
+            <h3 style="margin-top: 0.85rem;">Practise Step by Step</h3>
+            <p>Work through guided examples and structured exercises with transparent derivations.</p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-step-num">STEP 04</span>
+            <h3 style="margin-top: 0.85rem;">Assess Understanding</h3>
+            <p>Test your speed and accuracy with diagnostic quizzes and exam-style CBT questions.</p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-step-num">STEP 05</span>
+            <h3 style="margin-top: 0.85rem;">Improve Continuously</h3>
+            <p>Review feedback, close topic gaps, and track steady study consistency over time.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4 — FEATURED COURSES (Database-Driven via /api/courses/preview)
+         ====================================================================== -->
+    <section class="r1-section" id="featured-courses">
+      <div class="r1-section-head">
+        <div>
+          <span class="r1-eyebrow">Featured Courses</span>
+          <h2>Explore Published Curriculum Courses</h2>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+          <p class="r1-section-lead">
+            Live courses currently published in the Ziglag Institute catalogue.
+          </p>
+          <a href="courses.html" class="btn btn-secondary btn-sm">View Full Catalogue ➜</a>
+        </div>
+      </div>
+
+      <div id="featured-courses-grid" class="r1-grid-3" aria-live="polite">
+        <div class="r1-card r1-skeleton-card" aria-hidden="true"></div>
+        <div class="r1-card r1-skeleton-card" aria-hidden="true"></div>
+        <div class="r1-card r1-skeleton-card" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 5 — INTERACTIVE LEARNING
+         ====================================================================== -->
+    <section class="r1-section r1-section--subtle" id="mathematics-and-science">
+      <div class="r1-section-head">
+        <div>
+          <span class="r1-eyebrow">Interactive Learning</span>
+          <h2>Experience the Ziglag Learning Environment</h2>
+        </div>
+        <p class="r1-section-lead">
+          Digital drills, clean mathematical typesetting, and worked derivations built to make challenging ideas clear.
+        </p>
+      </div>
+
+      <div class="r1-capability-strip">
+        <div class="r1-capability-pill">
+          <div class="r1-card-icon">📈</div>
+          <div>
+            <strong>Animated Explanations</strong>
+            <span>Interactive curve tracers and visual proofs.</span>
+          </div>
+        </div>
+        <div class="r1-capability-pill">
+          <div class="r1-card-icon r1-card-icon--orange">📝</div>
+          <div>
+            <strong>Worked Examples</strong>
+            <span>Step-by-step derivations for every solution.</span>
+          </div>
+        </div>
+        <div class="r1-capability-pill">
+          <div class="r1-card-icon">⚡</div>
+          <div>
+            <strong>Interactive Exercises</strong>
+            <span>Immediate diagnostic hints and feedback.</span>
+          </div>
+        </div>
+        <div class="r1-capability-pill">
+          <div class="r1-card-icon r1-card-icon--navy">🎓</div>
+          <div>
+            <strong>Exam Preparation</strong>
+            <span>Calibrated to WAEC, NECO, and JAMB rubrics.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="r1-grid-2">
+        <!-- Interactive Diagnostic Drill -->
+        <div class="r1-card" style="padding: 2rem;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.5rem;">
               <span class="hub-xp-chip" style="font-size: 0.8rem; color: var(--color-teal-text);">⚡ Interactive Diagnostic Drill</span>
-              <span style="font-size: 0.78rem; color: var(--color-text-secondary); font-weight: 600;">+50 XP Challenge</span>
+              <span style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--color-text-secondary); font-weight: 600;">Sample Problem</span>
             </div>
 
             <div id="hero-cbt-drill">
-              <p style="font-size: 1.05rem; font-weight: 600; color: var(--color-navy); margin-bottom: 1rem;">
-                Evaluate for real variable <span style="font-family: var(--font-mono); color: var(--color-teal-text);">y</span>: <strong style="color: var(--color-navy);">log₂(y² - 1) = 3</strong>
+              <p style="font-size: 1.05rem; font-weight: 600; color: var(--color-text-main); margin-bottom: 1rem;">
+                Evaluate for real variable <span style="font-family: var(--font-mono); color: var(--color-teal-text);">y</span>: <strong style="color: var(--color-text-main);">log₂(y² - 1) = 3</strong>
               </p>
 
               <div class="cbt-options-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 1rem;">
-                <button class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">A) y = ±2</button>
-                <button class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, true)" style="justify-content: flex-start; padding: 0.65rem 1rem;">B) y = ±3</button>
-                <button class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">C) y = ±4</button>
-                <button class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">D) y = ±9</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">A) y = ±2</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, true)" style="justify-content: flex-start; padding: 0.65rem 1rem;">B) y = ±3</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">C) y = ±4</button>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="handleHeroCbtAnswer(this, false)" style="justify-content: flex-start; padding: 0.65rem 1rem;">D) y = ±9</button>
               </div>
 
-              <!-- Interactive Feedback Panel -->
               <div id="hero-cbt-feedback" style="display: none; padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--color-border); background: var(--color-surface-subtle); font-size: 0.9rem; line-height: 1.5;"></div>
-            </div>
-
-            <div class="experience-feature-list">
-              <div class="experience-feature-item">
-                <div class="experience-icon-wrap">✨</div>
-                <div>
-                  <h4 style="font-size: 0.95rem; margin-bottom: 0.2rem; color: var(--color-navy);">Step-by-Step Derivations</h4>
-                  <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-secondary);">Every problem comes with complete mathematical proofs and intermediate steps.</p>
-                </div>
-              </div>
-
-              <div class="experience-feature-item">
-                <div class="experience-icon-wrap" style="color: var(--color-amber-text); background: var(--color-orange-soft);">📈</div>
-                <div>
-                  <h4 style="font-size: 0.95rem; margin-bottom: 0.2rem; color: var(--color-navy);">Progress & Streak Tracking</h4>
-                  <p style="font-size: 0.85rem; margin: 0; color: var(--color-text-secondary);">Measure syllabus completion, earn study XP, and maintain continuous revision streaks.</p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
 
-        <!-- Right: Mathematical Notation Sandbox -->
-        <div>
-          <div class="glass-card" style="padding: 2rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
-              <h3 style="font-size: 1.15rem; margin: 0; color: var(--color-navy);">Mathematical Notation Sandbox</h3>
+        <!-- Mathematical Notation Sandbox -->
+        <div class="r1-card" style="padding: 2rem;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.5rem;">
+              <h3 style="font-size: 1.15rem; margin: 0;">Mathematical Notation Sandbox</h3>
               <span class="hub-level-chip" style="font-size: 0.72rem; color: var(--color-teal-text);">Live Typesetter</span>
             </div>
-            <p style="font-size: 0.88rem; margin-bottom: 1.25rem; color: var(--color-text-secondary);">
-              Click below to observe how mathematical formulas are typeset with rigor, clarity, and precision:
+            <p style="font-size: 0.88rem; margin-bottom: 1.15rem; color: var(--color-text-secondary);">
+              Inspect how mathematical and physics equations are typeset with academic clarity:
             </p>
 
             <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.25rem;">
-              <button class="btn btn-secondary btn-sm" onclick="showSandboxMath('quad')">Quadratic</button>
-              <button class="btn btn-secondary btn-sm" onclick="showSandboxMath('limits')">Limits</button>
-              <button class="btn btn-secondary btn-sm" onclick="showSandboxMath('integrals')">Integrals</button>
-              <button class="btn btn-secondary btn-sm" onclick="showSandboxMath('fractions')">Fractions</button>
-              <button class="btn btn-secondary btn-sm" onclick="showSandboxMath('physics')">Physics Law</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="showSandboxMath('quad')">Quadratic</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="showSandboxMath('limits')">Limits</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="showSandboxMath('integrals')">Integrals</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="showSandboxMath('fractions')">Fractions</button>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="showSandboxMath('physics')">Physics Law</button>
             </div>
 
-            <!-- Sandbox Formula Display Screen -->
-            <div id="sandbox-display-panel" style="background: var(--color-surface-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: 2rem 1.5rem; text-align: center; min-height: 180px; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: all 0.2s ease;">
-              <h4 id="sandbox-title" style="color: var(--color-navy); margin-bottom: 0.75rem; font-size: 1.05rem;">Quadratic Formula</h4>
+            <div id="sandbox-display-panel" style="background: var(--color-surface-subtle); border: 1px solid var(--color-border); border-radius: var(--radius-sm); padding: 1.75rem 1.25rem; text-align: center; min-height: 170px; display: flex; flex-direction: column; justify-content: center; align-items: center; transition: all 0.2s ease;">
+              <h4 id="sandbox-title" style="margin-bottom: 0.75rem; font-size: 1.05rem;">Quadratic Formula</h4>
               <div class="math-block" id="sandbox-math-block" style="background: transparent; box-shadow: none; padding: 0; margin: 0.5rem 0;">
                 <span class="math-symbol">x</span>
                 <span class="math-op">=</span>
@@ -631,44 +536,151 @@
     </section>
 
     <!-- ======================================================================
-         7. EXAMINATION PREPARATION & 1-ON-1 TUTORING
+         SECTION 6 — EXAMINATION PREPARATION (WAEC/WASSCE, NECO, JAMB/UTME)
          ====================================================================== -->
-    <section class="section-wrapper" id="tutoring">
+    <section class="r1-section" id="exam-preparation">
+      <div class="r1-section-head">
+        <div>
+          <span class="r1-eyebrow">Examination Preparation</span>
+          <h2>Targeted Tracks for National &amp; Matriculation Exams</h2>
+        </div>
+        <p class="r1-section-lead">
+          Dedicated preparation aligned with official syllabi, marking schemes, and timed CBT examination standards.
+        </p>
+      </div>
+
+      <div class="r1-grid-3">
+        <article class="r1-card">
+          <div>
+            <span class="r1-eyebrow" style="margin-bottom: 0.85rem;">WAEC / WASSCE</span>
+            <h3>Senior School Certificate Mastery</h3>
+            <p>
+              Complete coverage of WASSCE theory proofs and objective questions with examiner marking rubric guidance.
+            </p>
+            <ul class="pathway-features" style="margin-top: 1rem;">
+              <li><span>✓</span> Step-by-step theory derivations</li>
+              <li><span>✓</span> Circle theorems, trigonometry &amp; mensuration</li>
+              <li><span>✓</span> Structured past-question walkthroughs</li>
+            </ul>
+          </div>
+          <a href="courses.html?sphere=exams" class="btn btn-primary btn-sm">Explore WASSCE Track ➜</a>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-eyebrow" style="margin-bottom: 0.85rem;">NECO</span>
+            <h3>NECO SSCE &amp; Practical Readiness</h3>
+            <p>
+              Comprehensive syllabus alignment for NECO Mathematics and Sciences, reinforcing both analytical and practical skills.
+            </p>
+            <ul class="pathway-features" style="margin-top: 1rem;">
+              <li><span>✓</span> Complete NERDC-aligned topic coverage</li>
+              <li><span>✓</span> Worked numerical &amp; experimental problems</li>
+              <li><span>✓</span> Topic-by-topic mastery checkpoints</li>
+            </ul>
+          </div>
+          <a href="courses.html?sphere=exams" class="btn btn-secondary btn-sm">Explore NECO Track ➜</a>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <span class="r1-eyebrow" style="margin-bottom: 0.85rem; background: var(--color-orange-soft); color: var(--color-amber-text); border-color: rgba(242, 140, 40, 0.25);">JAMB / UTME</span>
+            <h3>High-Speed UTME &amp; CBT Training</h3>
+            <p>
+              Speed-run problem techniques, calculator-free shortcuts, and timed computer-based mock practice for university admission.
+            </p>
+            <ul class="pathway-features" style="margin-top: 1rem;">
+              <li><span>✓</span> 40-question timed CBT mock drills</li>
+              <li><span>✓</span> Rapid algebra, calculus &amp; physics shortcuts</li>
+              <li><span>✓</span> Instant score &amp; topic gap diagnostics</li>
+            </ul>
+          </div>
+          <a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Launch CBT Mock ➜</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 7 — WHY ZIGLAG INSTITUTE & 1-ON-1 MENTORSHIP
+         ====================================================================== -->
+    <section class="r1-section" id="why-ziglag" style="padding-top: 1.5rem;">
+      <div class="r1-section-head">
+        <div>
+          <span class="r1-eyebrow">Why Ziglag Institute</span>
+          <h2>Built on Rigorous Foundations &amp; Real Accountability</h2>
+        </div>
+        <p class="r1-section-lead">
+          We combine institutional academic standards with direct mentorship so every learner builds genuine mathematical independence.
+        </p>
+      </div>
+
+      <div class="r1-grid-3" style="margin-bottom: 2.25rem;">
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon">🏛️</div>
+            <h3 style="margin-top: 1rem;">Strong Conceptual Foundations</h3>
+            <p>
+              We teach why theorems and scientific laws hold, ensuring students can solve unfamiliar problems under exam pressure.
+            </p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon r1-card-icon--orange">🔬</div>
+            <h3 style="margin-top: 1rem;">Practical Understanding</h3>
+            <p>
+              Abstract equations are connected directly to visual graphs, physical phenomena, and real-world analytical reasoning.
+            </p>
+          </div>
+        </article>
+
+        <article class="r1-card">
+          <div>
+            <div class="r1-card-icon r1-card-icon--navy">🤝</div>
+            <h3 style="margin-top: 1rem;">Academic Excellence &amp; Support</h3>
+            <p>
+              Instruction is led by qualified educators with transparent student care via <a href="mailto:ziglaginstitute@gmail.com">ziglaginstitute@gmail.com</a>.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 1-on-1 Tutoring Spotlight -->
       <div class="tutoring-banner-card">
         <div>
           <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-pill); padding: 0.3rem 0.8rem; font-size: 0.8rem; font-weight: 700; color: #10B981; margin-bottom: 1rem;">
             <span>🟢</span> Accepting Students for 2026 Academic Season
           </div>
 
-          <h2 style="font-size: clamp(1.85rem, 3vw, 2.4rem); margin-bottom: 1rem; color: var(--color-navy);">
+          <h2 style="font-size: clamp(1.7rem, 2.8vw, 2.25rem); margin-bottom: 0.85rem;">
             Personalised 1-on-1 Tutoring with Mr. Isaac Olusola
           </h2>
 
-          <p style="font-size: 1.05rem; line-height: 1.65; margin-bottom: 1.5rem; color: var(--color-text-secondary);">
-            Get unstuck immediately. Learn directly through private interactive whiteboard sessions tailored to your individual pace, specific roadblocks, and upcoming examination milestones.
+          <p style="font-size: 1rem; line-height: 1.65; margin-bottom: 1.5rem; color: var(--color-text-secondary);">
+            Learn directly through private interactive whiteboard sessions tailored to your individual pace, concept roadblocks, and examination goals.
           </p>
 
-          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;">
-            <div style="background: var(--color-white); border: 1px solid var(--color-border); padding: 1rem; border-radius: var(--radius-sm);">
-              <strong style="color: var(--color-navy); display: block; font-size: 0.925rem;">🇳🇬 Local Curricula</strong>
+          <div class="tutoring-rate-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1.75rem;">
+            <div style="background: var(--color-surface); border: 1px solid var(--color-border); padding: 1rem; border-radius: var(--radius-sm);">
+              <strong style="display: block; font-size: 0.925rem;">🇳🇬 Local Curricula</strong>
               <span style="font-size: 0.85rem; color: var(--color-text-secondary);">Secondary, JAMB UTME, WASSCE</span>
               <div style="margin-top: 0.4rem; font-weight: 700; color: var(--color-teal-text); font-size: 1rem;">$15 / hour</div>
             </div>
 
-            <div style="background: var(--color-white); border: 1px solid var(--color-border); padding: 1rem; border-radius: var(--radius-sm);">
-              <strong style="color: var(--color-navy); display: block; font-size: 0.925rem;">🌍 International Curricula</strong>
-              <span style="font-size: 0.85rem; color: var(--color-text-secondary);">Cambridge GCSE, IGCSE & A-Levels</span>
+            <div style="background: var(--color-surface); border: 1px solid var(--color-border); padding: 1rem; border-radius: var(--radius-sm);">
+              <strong style="display: block; font-size: 0.925rem;">🌍 International Curricula</strong>
+              <span style="font-size: 0.85rem; color: var(--color-text-secondary);">Cambridge GCSE, IGCSE &amp; A-Levels</span>
               <div style="margin-top: 0.4rem; font-weight: 700; color: var(--color-teal-text); font-size: 1rem;">$25 / hour</div>
             </div>
           </div>
 
-          <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+          <div style="display: flex; gap: 0.85rem; flex-wrap: wrap; align-items: center;">
             <a href="tutoring.html" class="btn btn-primary btn-lg">Book 1-on-1 Class ➜</a>
             <a href="about.html#people" class="btn btn-secondary btn-lg">Read Instructor Bio</a>
           </div>
         </div>
 
-        <!-- Educator Profile Card -->
         <div class="tutor-profile-badge">
           <div class="tutor-avatar-frame">
             <picture>
@@ -676,141 +688,95 @@
               <img src="assets/isaac_olusola_avatar.jpg" alt="Mr. Isaac Olusola - Lead Applied Mathematician" loading="lazy">
             </picture>
           </div>
-
           <div>
-            <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem; color: var(--color-navy);">Mr. Isaac Olusola</h3>
+            <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Mr. Isaac Olusola</h3>
             <div style="font-size: 0.85rem; color: var(--color-teal-text); font-weight: 700;">MSc in Applied Mathematics</div>
-            <p style="font-size: 0.85rem; margin-top: 0.5rem; margin-bottom: 0; color: var(--color-text-secondary);">Founder & Lead STEM Educator with over 5 years of mathematics pedagogy.</p>
+            <p style="font-size: 0.85rem; margin-top: 0.5rem; margin-bottom: 0; color: var(--color-text-secondary);">Founder &amp; Lead STEM Educator with over 5 years of mathematics pedagogy.</p>
           </div>
-
           <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-top: 0.25rem;">
             <span class="hub-level-chip" style="font-size: 0.72rem; color: var(--color-teal-text);">⭐ 5.0 Rating</span>
-            <span class="hub-level-chip" style="font-size: 0.72rem; background: var(--color-navy-soft); color: var(--color-navy);">Mon – Sat Slots</span>
+            <span class="hub-level-chip" style="font-size: 0.72rem; background: var(--color-navy-soft); color: var(--color-text-main);">Mon – Sat Slots</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         8. WHY STUDENTS SHOULD LEARN WITH ZIGLAG INSTITUTE
+         SECTION 8 — FINAL CALL TO ACTION
          ====================================================================== -->
-    <section class="section-wrapper" id="why-ziglag">
-      <div class="section-header">
-        <div class="section-title-wrap">
-          <span class="section-subtitle">Academic Integrity</span>
-          <h2>Why Students & Schools Trust Ziglag Institute</h2>
-        </div>
-        <p style="max-width: 480px; text-align: right;" class="text-muted">
-          Our reputation is grounded in authentic educational rigor, syllabus fidelity, and genuine student mentorship.
-        </p>
-      </div>
-
-      <div class="trust-grid">
-        <div class="trust-card">
-          <div style="font-size: 1.75rem; color: var(--color-teal-text);">🏛️</div>
-          <h4>Curriculum-Calibrated Standards</h4>
+    <section class="r1-section" style="padding-top: 1rem; padding-bottom: 3rem;">
+      <div class="r1-cta-banner">
+        <div>
+          <h2>Ready to Build Lasting Mathematical Confidence?</h2>
           <p>
-            All video lectures, syllabus modules, and past question solutions are calibrated strictly to NERDC national standards, WAEC theory requirements, and JAMB UTME testing blueprints.
+            Create your free student account to begin structured lessons, or browse our published mathematics and science courses today.
           </p>
         </div>
-
-        <div class="trust-card">
-          <div style="font-size: 1.75rem; color: var(--color-amber-text);">👨‍🏫</div>
-          <h4>Direct Educator Accountability</h4>
-          <p>
-            Instruction is led directly by qualified mathematicians and experienced educators. Questions receive verified, academically vetted responses rather than unvetted crowdsourced guesses.
-          </p>
-        </div>
-
-        <div class="trust-card">
-          <div style="font-size: 1.75rem; color: #10B981;">🤝</div>
-          <h4>Transparent Channels & Student Care</h4>
-          <p>
-            We maintain open communication with parents and students. Inquiries, tutoring requirements, and feedback are handled directly via verified email at <a href="mailto:ziglaginstitute@gmail.com" style="color: var(--color-teal-text); font-weight: 600;">ziglaginstitute@gmail.com</a>.
-          </p>
+        <div class="r1-cta-actions">
+          <a href="register.html" class="btn btn-primary btn-lg">Start Learning ➜</a>
+          <a href="courses.html" class="btn btn-secondary btn-lg" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); color: #FFFFFF;">Explore Courses</a>
         </div>
       </div>
     </section>
 
     <!-- ======================================================================
-         9. FINAL CALL TO ACTION
-         ====================================================================== -->
-    <section class="section-wrapper" style="padding-top: 1rem; padding-bottom: 2rem;">
-      <div class="cta-banner-card">
-        <h2>Ready to Master Mathematics & Science?</h2>
-        <p>
-          Take the first step toward effortless mathematical confidence and examination distinction. Explore our syllabus courses or book a private 1-on-1 whiteboard coaching session today.
-        </p>
-        <div class="cta-banner-actions">
-          <a href="register.html" class="btn btn-primary btn-lg">Get Started Today ➜</a>
-          <a href="login.html" class="btn btn-secondary btn-lg" style="background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.3); color: #FFFFFF;">Sign In to Student Portal</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         10. FOOTER
+         SECTION 9 — FOOTER
          ====================================================================== -->
     <footer class="footer">
       <div class="footer-content">
-        <!-- Brand Info -->
         <div class="footer-brand">
           <a href="index.html" class="logo">
             <img src="ZIG logo transparent.png" alt="Ziglag Institute Logo" class="logo-img">
             <span>Ziglag Institute</span>
           </a>
           <p style="font-size: 0.925rem; color: #CBD5E1; line-height: 1.6; margin-top: 0.5rem;">
-            An academic institution engineered to empower learners with cutting-edge mathematical education, examination confidence, and practical scientific intuition.
+            Mathematics. Science. Innovation. An academic institution empowering learners with clear mathematical reasoning and examination readiness.
           </p>
-          <div class="footer-socials" style="margin-top: 1rem; display: flex; gap: 1rem;">
-            <a href="https://youtube.com/@ziglaginstitute?si=pb96DBtz9CQRfpbn" target="_blank" rel="noopener" style="color: #CBD5E1; font-size: 0.85rem;" title="YouTube Channel">🎥 YouTube</a>
-            <a href="https://www.linkedin.com/in/isaac-olusola-2a2b2218b" target="_blank" rel="noopener" style="color: #CBD5E1; font-size: 0.85rem;" title="LinkedIn Profile">🔗 LinkedIn</a>
-            <a href="https://github.com/ziglaginstitute-del" target="_blank" rel="noopener" style="color: #CBD5E1; font-size: 0.85rem;" title="GitHub Profile">💻 GitHub</a>
+          <div class="footer-socials" style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="https://youtube.com/@ziglaginstitute?si=pb96DBtz9CQRfpbn" target="_blank" rel="noopener noreferrer" style="color: #CBD5E1; font-size: 0.85rem;">🎥 YouTube</a>
+            <a href="https://www.linkedin.com/in/isaac-olusola-2a2b2218b" target="_blank" rel="noopener noreferrer" style="color: #CBD5E1; font-size: 0.85rem;">🔗 LinkedIn</a>
+            <a href="https://github.com/ziglaginstitute-del" target="_blank" rel="noopener noreferrer" style="color: #CBD5E1; font-size: 0.85rem;">💻 GitHub</a>
           </div>
         </div>
 
-        <!-- Column 1: Learning Pathways -->
         <div class="footer-links-col">
           <h4 style="color: #FFFFFF;">Pathways</h4>
           <ul>
             <li><a href="courses.html?sphere=secondary">Junior Secondary Math</a></li>
             <li><a href="courses.html?sphere=secondary">Senior Secondary Math</a></li>
-            <li><a href="courses.html?sphere=exams">WASSCE & NECO Prep</a></li>
+            <li><a href="courses.html?sphere=exams">WASSCE &amp; NECO Prep</a></li>
             <li><a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer">JAMB / UTME Mock</a></li>
-            <li><a href="courses.html?sphere=exams">Physics & STEM Sciences</a></li>
+            <li><a href="courses.html?sphere=exams">Physics &amp; STEM Sciences</a></li>
           </ul>
         </div>
 
-        <!-- Column 2: Platform -->
         <div class="footer-links-col">
           <h4 style="color: #FFFFFF;">Platform</h4>
           <ul>
             <li><a href="dashboard.html">Student Dashboard</a></li>
             <li><a href="register.html">Student Registration</a></li>
-            <li><a href="courses.html">Syllabus Courses</a></li>
+            <li><a href="courses.html">Course Catalogue</a></li>
             <li><a href="tutoring.html">1-on-1 Private Tutoring</a></li>
             <li><a href="vault.html">Resource Vault</a></li>
-            <li><a href="qa.html">Community Q&A Hub</a></li>
-            <li><a href="https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app" target="_blank" rel="noopener noreferrer">CBT Mock Hall</a></li>
+            <li><a href="qa.html">Community Q&amp;A Hub</a></li>
           </ul>
         </div>
 
-        <!-- Column 3: Organization & Contact -->
         <div class="footer-links-col">
-          <h4 style="color: #FFFFFF;">Organization</h4>
+          <h4 style="color: #FFFFFF;">Institution &amp; Contact</h4>
           <ul>
-            <li><a href="about.html">About Ziglag</a></li>
+            <li><a href="about.html">About Ziglag Institute</a></li>
             <li><a href="about.html#people">Academic Faculty</a></li>
             <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="mailto:ziglaginstitute@gmail.com" style="color: var(--color-amber-text);">ziglaginstitute@gmail.com</a></li>
+            <li><a href="mailto:ziglaginstitute@gmail.com" style="color: #FBBF24;">ziglaginstitute@gmail.com</a></li>
             <li><span style="font-size: 0.85rem; color: #94A3B8;">9, Oriade Close, Lagos, Nigeria</span></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p style="color: #94A3B8; font-size: 0.875rem;">&copy; 2026 Ziglag Institute. Minds in Motion, Futures in Focus.</p>
-        <p style="color: #94A3B8; font-size: 0.875rem;">Premium Modern Educational Technology Platform</p>
+        <p style="color: #94A3B8; font-size: 0.875rem;">&copy; 2026 Ziglag Institute. Mathematics. Science. Innovation.</p>
+        <p style="color: #94A3B8; font-size: 0.875rem;">Structured Mathematics &amp; Science Education</p>
       </div>
     </footer>
 
@@ -820,6 +786,85 @@
   <script src="ziglag-db.js"></script>
   <script src="app.js"></script>
   <script>
+    // ==========================================================================
+    // FEATURED COURSES LOADER (Database-Driven via /api/courses/preview)
+    // ==========================================================================
+    (function loadFeaturedCourses() {
+      const grid = document.getElementById("featured-courses-grid");
+      if (!grid) return;
+
+      function escapeHtml(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      fetch("/api/courses/preview", { headers: { "Accept": "application/json" } })
+        .then(res => {
+          if (!res.ok) throw new Error("Failed to load courses");
+          return res.json();
+        })
+        .then(payload => {
+          const courses = Array.isArray(payload && payload.courses) ? payload.courses : [];
+          if (courses.length === 0) {
+            grid.innerHTML = `
+              <div class="r1-card" style="grid-column: 1 / -1; text-align: center; padding: 2.5rem;">
+                <div>
+                  <h3>Published Courses Coming Soon</h3>
+                  <p>Browse our curriculum pathways or create an account to receive updates when new courses open.</p>
+                </div>
+                <div><a href="courses.html" class="btn btn-secondary btn-sm">Open Course Catalogue ➜</a></div>
+              </div>
+            `;
+            return;
+          }
+
+          const featured = courses.slice(0, 6);
+          grid.innerHTML = featured.map(course => {
+            const id = encodeURIComponent(course.id || "");
+            const icon = escapeHtml(course.icon || "📐");
+            const level = escapeHtml(course.education_level || course.level || "Curriculum");
+            const title = escapeHtml(course.title || "Course");
+            const desc = escapeHtml(course.description || course.examination_pathway || "Structured curriculum course.");
+            const lectures = Number.isFinite(Number(course.lecture_count)) ? Number(course.lecture_count) : 0;
+            const duration = escapeHtml(course.duration || "Self-paced");
+            return `
+              <article class="r1-card">
+                <div>
+                  <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.85rem;">
+                    <div class="r1-card-icon">${icon}</div>
+                    <span class="r1-tag">${level}</span>
+                  </div>
+                  <h3>${title}</h3>
+                  <p>${desc}</p>
+                </div>
+                <div>
+                  <div class="r1-course-meta">
+                    <span>${lectures} ${lectures === 1 ? "Lesson" : "Lessons"}</span>
+                    <span>${duration}</span>
+                  </div>
+                  <a href="courses.html?course=${id}" class="btn btn-secondary btn-sm" style="width: 100%; margin-top: 0.85rem;">Explore Course ➜</a>
+                </div>
+              </article>
+            `;
+          }).join("");
+        })
+        .catch(() => {
+          grid.innerHTML = `
+            <div class="r1-card" style="grid-column: 1 / -1; text-align: center; padding: 2rem;">
+              <div>
+                <h3>Explore the Full Course Catalogue</h3>
+                <p>View all published mathematics and science courses in our catalogue.</p>
+              </div>
+              <div><a href="courses.html" class="btn btn-primary btn-sm">Browse Courses ➜</a></div>
+            </div>
+          `;
+        });
+    })();
+
     // ==========================================================================
     // HERO MATHEMATICAL VISUALISATION CONTROLLER
     // ==========================================================================
@@ -831,7 +876,10 @@
         tangentX1: 250, tangentY1: 80, tangentX2: 375, tangentY2: 80,
         tracerX: 312.5, tracerY: 80,
         badgeText: "P(π/2, 1.0)",
-        trianglePoints: "250,150 312.5,150 312.5,80"
+        trianglePoints: "250,150 312.5,150 312.5,80",
+        deriv: "f'(x) = cos(x)",
+        slope: "Slope m = 0.0",
+        integral: "∫ sin(x) dx = -cos(x) + C"
       },
       parabola: {
         title: "Parabolic Trajectory: y = -0.003(x - 250)² + 80",
@@ -840,7 +888,10 @@
         tangentX1: 175, tangentY1: 45, tangentX2: 325, tangentY2: 45,
         tracerX: 250, tracerY: 45,
         badgeText: "Vertex(0, 4.2)",
-        trianglePoints: "250,150 250,45 200,150"
+        trianglePoints: "250,150 250,45 200,150",
+        deriv: "f'(x) = -2ax",
+        slope: "Vertex m = 0.0",
+        integral: "∫ (-ax² + c) dx = -ax³/3 + cx"
       },
       gaussian: {
         title: "Gaussian Normal Distribution: f(x) = e^(-x²)",
@@ -849,7 +900,10 @@
         tangentX1: 180, tangentY1: 60, tangentX2: 320, tangentY2: 60,
         tracerX: 250, tracerY: 60,
         badgeText: "Mean μ = 0",
-        trianglePoints: "250,150 250,60 280,150"
+        trianglePoints: "250,150 250,60 280,150",
+        deriv: "f'(x) = -2x·e^(-x²)",
+        slope: "Peak m = 0.0",
+        integral: "∫ e^(-x²) dx = √π"
       }
     };
 
@@ -865,6 +919,9 @@
       const tracerEl = document.getElementById("svg-tracer-point");
       const badgeText = document.querySelector("#svg-coord-badge text");
       const triangleEl = document.querySelector("#svg-geometric-shape polygon");
+      const derivChip = document.getElementById("vis-derivative-chip");
+      const slopeChip = document.getElementById("vis-slope-chip");
+      const integralText = document.getElementById("vis-integral-text");
 
       if (titleEl) titleEl.innerText = config.title;
       if (pathEl) pathEl.setAttribute("d", config.pathD);
@@ -883,6 +940,9 @@
       if (triangleEl && config.trianglePoints) {
         triangleEl.setAttribute("points", config.trianglePoints);
       }
+      if (derivChip) derivChip.textContent = config.deriv;
+      if (slopeChip) slopeChip.textContent = config.slope;
+      if (integralText) integralText.textContent = config.integral;
     }
 
     // ==========================================================================
@@ -943,11 +1003,11 @@
           <span class="math-op">=</span>
           <div class="math-frac">
             <span class="math-num">
-              <span>1</span> <span class="math-op">+</span> 
+              <span>1</span> <span class="math-op">+</span>
               <div class="math-frac"><span class="math-num">1</span><span class="math-den">2</span></div>
             </span>
             <span class="math-den">
-              <span>1</span> <span class="math-op">-</span> 
+              <span>1</span> <span class="math-op">-</span>
               <div class="math-frac"><span class="math-num">1</span><span class="math-den">3</span></div>
             </span>
           </div>
@@ -1025,9 +1085,9 @@
         feedbackPanel.style.background = "rgba(16, 185, 129, 0.08)";
         feedbackPanel.innerHTML = `
           <div style="display:flex; align-items:center; gap:0.4rem; margin-bottom:0.35rem; color:#10B981; font-weight:700;">
-            <span>🎉</span> Correct! +50 XP Earned!
+            <span>🎉</span> Correct! Step-by-Step Solution Verified
           </div>
-          <div style="color:var(--color-text-main);"><strong>Step-by-Step Derivation:</strong> Convert logarithmic form to exponential form: 
+          <div style="color:var(--color-text-main);"><strong>Step-by-Step Derivation:</strong> Convert logarithmic form to exponential form:
             <em>log₂(y² - 1) = 3 ⟹ y² - 1 = 2³ = 8 ⟹ y² = 9 ⟹ y = ±3</em>.
           </div>
         `;
@@ -1043,7 +1103,7 @@
           <div style="color:#EF4444; font-weight:700; margin-bottom:0.25rem;">
             <span>⚠️</span> Not quite. Remember: log₂(A) = 3 implies A = 2³ = 8!
           </div>
-          <button class="btn btn-secondary btn-sm" style="margin-top:0.4rem;" onclick="resetHeroCbt()">Try Again ↺</button>
+          <button type="button" class="btn btn-secondary btn-sm" style="margin-top:0.4rem;" onclick="resetHeroCbt()">Try Again ↺</button>
         `;
       }
     }
