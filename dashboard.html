@@ -2110,24 +2110,31 @@
       }
 
       // 4. Weekly Activity Metric (7 Lagos Calendar Days: Mon-Sun)
+      const weeklyActivity = Array.isArray(stats.weekly_activity) ? stats.weekly_activity : [];
+      const weeklyActiveDays = weeklyActivity.reduce((count, day) => {
+        return count + (day && day.is_active === true ? 1 : 0);
+      }, 0);
+
       const activeDaysEl = document.getElementById("dash-active-days");
       if (activeDaysEl) {
-        const streak = stats.current_streak || 0;
-        activeDaysEl.textContent = `${streak} ${streak === 1 ? 'Day' : 'Days'}`;
+        activeDaysEl.textContent = `${weeklyActiveDays} ${weeklyActiveDays === 1 ? 'Day' : 'Days'}`;
       }
 
       const weekDotsEl = document.getElementById("dash-week-dots");
-      if (weekDotsEl && Array.isArray(stats.weekly_activity)) {
-        const todayStr = new Date().toISOString().split('T')[0];
-        weekDotsEl.innerHTML = stats.weekly_activity.map(day => {
-          const isToday = (day.date === todayStr);
-          const isDone = Boolean(day.is_active);
+      if (weekDotsEl && weeklyActivity.length > 0) {
+        const todayStr = (typeof data.today_date === 'string' && data.today_date)
+          ? data.today_date
+          : ((typeof stats.today_date === 'string' && stats.today_date) ? stats.today_date : '');
+        weekDotsEl.innerHTML = weeklyActivity.map(day => {
+          if (!day || typeof day !== 'object') return '';
+          const isToday = Boolean(todayStr && day.date === todayStr);
+          const isDone = (day.is_active === true);
           let cls = "hub-day-dot";
           if (isDone) cls += " done";
           if (isToday) cls += " today";
           const letter = escapeHtml((day.day_name || 'D').charAt(0));
           const studyMins = (typeof day.minutes_spent === 'number') ? day.minutes_spent : (day.seconds_spent ? Math.floor(day.seconds_spent / 60) : 0);
-          const title = `${escapeHtml(day.day_name)} (${day.date}): ${isDone ? `Active (${studyMins}m studied, ${day.xp_earned} XP, ${day.lessons_completed} lessons)` : 'No activity'}`;
+          const title = `${escapeHtml(day.day_name || 'Day')} (${escapeHtml(day.date || '')}): ${isDone ? `Active (${studyMins}m studied, ${day.xp_earned || 0} XP, ${day.lessons_completed || 0} lessons)` : 'No activity'}`;
           return `<span class="${cls}" title="${title}">${letter}${isDone ? ' ✓' : ''}</span>`;
         }).join('');
       }

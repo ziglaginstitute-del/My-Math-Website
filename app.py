@@ -1552,6 +1552,15 @@ def auth_register():
                 'field': 'email'
             }), 409
 
+        target_course_id = resolve_exam_course(intended_exam)
+        target_course = Course.query.filter_by(id=target_course_id, is_published=True).first()
+        if not target_course:
+            logging.error(f"[Auth Error] Registration blocked: target course '{target_course_id}' unavailable or unpublished.")
+            return jsonify({
+                'success': False,
+                'message': 'Registration is temporarily unavailable because your initial course could not be provisioned. Please try again later.'
+            }), 503
+
         p_hash = generate_password_hash(password, method='scrypt')
         now = datetime.now(timezone.utc)
         new_student = Student(
@@ -1568,6 +1577,18 @@ def auth_register():
             updated_at=now
         )
         db.session.add(new_student)
+        db.session.flush()
+
+        initial_enrollment = StudentEnrollment(
+            id=uuid.uuid4(),
+            student_id=new_student.id,
+            course_id=target_course.id,
+            enrolled_at=now,
+            is_pinned=True,
+            completed_at=None,
+            last_accessed_at=now
+        )
+        db.session.add(initial_enrollment)
         db.session.commit()
 
         logging.info(f"[Auth Audit] Student account successfully created for {norm_email}")
@@ -4957,34 +4978,14 @@ def close_study_session(student):
 @student_login_required
 def get_student_dashboard_summary(student):
     """
-    Returns authenticated student's learning dashboard summary and automatically
-    enrolls the student into their target exam preparation course if not already enrolled.
+    Returns authenticated student's read-only learning dashboard summary.
+    Enrolment is handled during registration and via POST /api/student/enroll.
     """
     try:
         lagos_tz = ZoneInfo('Africa/Lagos')
         lagos_today = datetime.now(lagos_tz).date()
 
-        # 1. Automatic Examination-Course Enrollment (idempotent, concurrency-safe)
-        target_course_id = resolve_exam_course(student.intended_exam)
-        target_course = Course.query.filter_by(id=target_course_id, is_published=True).first()
-
-        if target_course:
-            enroll_sql = text("""
-                INSERT INTO public.student_enrollments (
-                    id, student_id, course_id, enrolled_at, is_pinned, completed_at, last_accessed_at
-                )
-                VALUES (
-                    gen_random_uuid(), :student_id, :course_id, CURRENT_TIMESTAMP, TRUE, NULL, CURRENT_TIMESTAMP
-                )
-                ON CONFLICT (student_id, course_id) DO NOTHING;
-            """)
-            db.session.execute(enroll_sql, {
-                'student_id': str(student.id),
-                'course_id': target_course.id
-            })
-            db.session.commit()
-
-        # 2. Student Profile Section
+        # 1. Student Profile Section
         student_profile = {
             'full_name': student.full_name,
             'email': student.email,
@@ -5265,6 +5266,7 @@ def get_student_dashboard_summary(student):
 
         return jsonify({
             'success': True,
+            'today_date': lagos_today.isoformat(),
             'student': student_profile,
             'stats': {
                 'total_xp': total_xp,
@@ -5365,6 +5367,127 @@ def get_student_achievements_route(student):
             'code': 'ACHIEVEMENTS_RETRIEVAL_ERROR'
         }), 500
 
+
+
+# ============================================================================
+# PHASE 9.2A: EXPLICIT STUDENT COURSE ENROLMENT API
+# ============================================================================
+
+@app.route('/api/student/enroll', methods=['POST'])
+@student_login_required
+def enroll_student_in_course(student):
+    """
+    Authenticated, CSRF-protected endpoint allowing a student to enrol
+    themselves in an additional published course idempotently.
+    """
+    data = request.get_json(silent=True)
+    if data is None or not isinstance(data, dict):
+        return jsonify({
+            'success': False,
+            'message': 'Request body must be valid JSON.',
+            'code': 'INVALID_JSON'
+        }), 400
+
+    # 1. CSRF Token Verification
+    session_csrf = session.get('csrf_token')
+    req_csrf = request.headers.get('X-CSRF-Token') or request.headers.get('X-CSRFToken') or data.get('csrf_token')
+    if not session_csrf or not req_csrf or not secrets.compare_digest(str(req_csrf), str(session_csrf)):
+        return jsonify({
+            'success': False,
+            'message': 'Missing or invalid CSRF token. Please refresh and try again.',
+            'code': 'CSRF_FAILED'
+        }), 403
+
+    # 2. Validate course_id (never trust client-supplied student_id)
+    raw_course_id = data.get('course_id')
+    if not isinstance(raw_course_id, str) or not raw_course_id.strip():
+        return jsonify({
+            'success': False,
+            'message': 'course_id must be a non-empty string.',
+            'code': 'INVALID_COURSE_ID'
+        }), 400
+
+    course_id = raw_course_id.strip()
+    if len(course_id) > 100 or not re.match(r'^[a-zA-Z0-9_-]+$', course_id):
+        return jsonify({
+            'success': False,
+            'message': 'course_id format is invalid.',
+            'code': 'INVALID_COURSE_ID'
+        }), 400
+
+    # 3. Validate course exists and is published
+    course = Course.query.filter_by(id=course_id).first()
+    if not course or not course.is_published:
+        return jsonify({
+            'success': False,
+            'message': f'Course "{course_id}" was not found or is not available for enrolment.',
+            'code': 'COURSE_NOT_FOUND'
+        }), 404
+
+    # 4. Idempotent enrolment creation (enforced by uq_student_enrollments_student_course)
+    from sqlalchemy.exc import IntegrityError
+    try:
+        existing = StudentEnrollment.query.filter_by(
+            student_id=student.id,
+            course_id=course.id
+        ).first()
+        if existing:
+            return jsonify({
+                'success': True,
+                'course_id': course.id,
+                'created': False,
+                'already_enrolled': True,
+                'message': f'You are already enrolled in "{course.title}".'
+            }), 200
+
+        now = datetime.now(timezone.utc)
+        enrollment = StudentEnrollment(
+            id=uuid.uuid4(),
+            student_id=student.id,
+            course_id=course.id,
+            enrolled_at=now,
+            is_pinned=True,
+            completed_at=None,
+            last_accessed_at=now
+        )
+        db.session.add(enrollment)
+        db.session.commit()
+
+        return jsonify({
+            'success': True,
+            'course_id': course.id,
+            'created': True,
+            'already_enrolled': False,
+            'message': f'Successfully enrolled in "{course.title}".'
+        }), 201
+
+    except IntegrityError:
+        db.session.rollback()
+        existing = StudentEnrollment.query.filter_by(
+            student_id=student.id,
+            course_id=course.id
+        ).first()
+        if existing:
+            return jsonify({
+                'success': True,
+                'course_id': course.id,
+                'created': False,
+                'already_enrolled': True,
+                'message': f'You are already enrolled in "{course.title}".'
+            }), 200
+        return jsonify({
+            'success': False,
+            'message': 'Could not complete course enrolment due to a data constraint.',
+            'code': 'ENROLMENT_CONFLICT'
+        }), 409
+    except Exception as e:
+        db.session.rollback()
+        logging.error(f"[Enrolment API Error] Failed to enrol student {student.id} in {course_id}: {e}")
+        return jsonify({
+            'success': False,
+            'message': 'Failed to process course enrolment due to a server error.',
+            'code': 'ENROLMENT_ERROR'
+        }), 500
 
 
 # ============================================================================
