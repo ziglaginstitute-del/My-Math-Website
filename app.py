@@ -1201,7 +1201,7 @@ def courses():
 @app.route('/cbt.html')
 @app.route('/cbt')
 def cbt_redirect():
-    target = os.getenv('CBT_APP_URL', 'https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app')
+    target = os.getenv('CBT_APP_URL', 'https://cbt-jamb-website.vercel.app')
     query = request.query_string.decode('utf-8') if request.query_string else ''
     if query:
         sep = '&' if '?' in target else '?'
@@ -3367,7 +3367,7 @@ Your message has been delivered directly to Mr. Isaac Olusola (Founder & Lead In
 
 --- MATH & PHYSICS PROBLEMS ---
 If your message is a specific Mathematics or Physics question requiring step-by-step mathematical proofs, LaTeX equations, or diagram uploads, check out our interactive Community Q&A Hub:
-https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app / Q&A Hub (qa.html)
+https://cbt-jamb-website.vercel.app / Q&A Hub (qa.html)
 
 Warm regards,
 Mr. Isaac Olusola (MSc in Applied Mathematics)
@@ -3616,7 +3616,7 @@ A new question has been posted to the Community Math & Physics Hub on Ziglag Ins
 
 ---
 You can view, review, and post your verified educator solution on the portal at:
-https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app/qa.html or via Admin CMS.
+https://cbt-jamb-website.vercel.app/qa.html or via Admin CMS.
 
 Ziglag Institute Administration System
 """
@@ -3646,7 +3646,7 @@ A new response/solution has been submitted to your question "{question.title}" b
 
 ---
 To view the full step-by-step LaTeX derivation, mathematical formulas, and community discussion, visit:
-https://cbt-jamb-website-ziglaginstitute-8370s-projects.vercel.app/qa.html?qid={question.id}
+https://cbt-jamb-website.vercel.app/qa.html?qid={question.id}
 
 Keep learning and exploring!
 Ziglag Institute — Minds in Motion, Futures in Focus
